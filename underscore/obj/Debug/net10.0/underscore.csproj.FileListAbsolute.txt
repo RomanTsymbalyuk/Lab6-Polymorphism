@@ -1,0 +1,14 @@
+C:\Users\3EP0K\RiderProjects\underscore\underscore\bin\Debug\net10.0\underscore.exe
+C:\Users\3EP0K\RiderProjects\underscore\underscore\bin\Debug\net10.0\underscore.deps.json
+C:\Users\3EP0K\RiderProjects\underscore\underscore\bin\Debug\net10.0\underscore.runtimeconfig.json
+C:\Users\3EP0K\RiderProjects\underscore\underscore\bin\Debug\net10.0\underscore.dll
+C:\Users\3EP0K\RiderProjects\underscore\underscore\bin\Debug\net10.0\underscore.pdb
+C:\Users\3EP0K\RiderProjects\underscore\underscore\obj\Debug\net10.0\underscore.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\3EP0K\RiderProjects\underscore\underscore\obj\Debug\net10.0\underscore.AssemblyInfoInputs.cache
+C:\Users\3EP0K\RiderProjects\underscore\underscore\obj\Debug\net10.0\underscore.AssemblyInfo.cs
+C:\Users\3EP0K\RiderProjects\underscore\underscore\obj\Debug\net10.0\underscore.csproj.CoreCompileInputs.cache
+C:\Users\3EP0K\RiderProjects\underscore\underscore\obj\Debug\net10.0\underscore.dll
+C:\Users\3EP0K\RiderProjects\underscore\underscore\obj\Debug\net10.0\refint\underscore.dll
+C:\Users\3EP0K\RiderProjects\underscore\underscore\obj\Debug\net10.0\underscore.pdb
+C:\Users\3EP0K\RiderProjects\underscore\underscore\obj\Debug\net10.0\underscore.genruntimeconfig.cache
+C:\Users\3EP0K\RiderProjects\underscore\underscore\obj\Debug\net10.0\ref\underscore.dll
