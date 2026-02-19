@@ -160,6 +160,7 @@ namespace Lab6_Tsymbalyuk
      * - Абстрактний клас Shape
      * - Розрахунок площі та периметра для різних фігур
      */
+    // Fixed polymorphism issue
     public static class Task2_Shapes
     {
         public abstract class Shape
