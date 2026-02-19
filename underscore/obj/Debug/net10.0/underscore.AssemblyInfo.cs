@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("underscore")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c9af507a9a954d223586612d463245460a51d861")]
 [assembly: System.Reflection.AssemblyProductAttribute("underscore")]
 [assembly: System.Reflection.AssemblyTitleAttribute("underscore")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
