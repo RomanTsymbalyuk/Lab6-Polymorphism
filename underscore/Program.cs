@@ -61,6 +61,7 @@ namespace Lab6_Tsymbalyuk
      * - Інтерфейс IRefuelable
      * - Поліморфізм у методі Move()
      */
+    // Variant 1: Geometric Shapes
     public static class Task1_Vehicles
     {
         // Інтерфейс
